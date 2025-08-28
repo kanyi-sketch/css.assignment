@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #3498db;
+    color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-bottom: 4px solid #2980b9;
+}
+
+nav button {
+    margin: 5px;
+    padding: 10px 20px;
+    border: 2px solid #2980b9;
+    background-color: white;
+    color: #3498bd;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.card {
+    background-color: white;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 500px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+footer {
+    background-color: #eee;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+    border-top: 2px solid #ccc;
+}
